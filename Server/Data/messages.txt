@@ -1,201 +1,40 @@
 3|tuyen|q|alo
-3|tuyen|q|.
-3|q|tuyen|1
-3|q|tuyen|2
-3|qq|q|alo
-4|q|AI|a
-4|q|AI|B
-3|q|qq|?
-3|q|tuyen|?
-3|tuyen|q|gì cơ
-3|tuyen|q|không sao
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|tuyen|q|1
-3|q|tuyen|alo
-3|q|tuyen|1
-3|tuyen|q|1
-3|tuyen|q|alo
-4|tuyen|AI|alo
-4|tuyen|AI|?
-3|tuyen|q|?
-3|tuyen|q|.
-3|tuyen|q|.
-3|q|tuyen|.
-3|q|tuyen|lo
-3|q|tuyen|[FILE] Untitled document.txt
-3|tuyen|q|.
-3|tuyen|q|?
-3|q|tuyen|[FILE] Untitled document (1).txt
-3|q|tuyen|[FILE] 1765307630_Untitled document.txt
-3|q|tuyen|[FILE] 1765309122_Lecture5_IO Interfaces (2).pdf
-3|tuyen|q|.
-3|q|tuyen|[FILE] 1765309884_Doan_Van_Tuyen (1).doc
-3|q|tuyen|[FILE] 1765310867_Untitled document.txt
-3|q|tuyen|[FILE] 1765310922_Tên sinh viên_ Đoàn Văn Tuyền - 23020151.docx
-3|q|tuyen|.
-3|tuyen|q|k
-3|tuyen|q|k
-3|tuyen|q|k
-3|tuyen|q|k
-4|q|AI|1
-4|q|AI|2
-4|q|AI|3
-4|q|AI|4
-4|q|AI|5
-4|q|AI|6
-4|q|AI|7
-4|q|AI|8
-4|q|AI|5
-4|q|AI|3
-4|q|AI|2
-4|q|AI|4
-4|q|AI|6
-4|q|AI|?
-3|q|tuyen|.
-4|q|AI|3
-4|qq|CNTT|1
-4|qq|CNTT|1
-4|qq|CNTT|1
-4|q|CNTT|12
-3|q|qq|1
-3|q|qq|1
-3|q|qq|2
-3|q|qq|2
-3|qq|q|a
-3|qq|q|.
-3|q|qq|ok
-3|q|qq|vclll
-3|q|qq|ừ
-4|qq|CNTT|?
-3|tuyen|q|1
-4|tuyen|AI|?
-3|tuyen|q|à
-3|q|tuyen|gì
-4|tuyen|CNTT|[FILE] 1765316382_Doan_Van_Tuyen (1).doc
-4|q|CNTT|sao
-3|tuyen|q|không ku
-3|q|tuyen|ừ
-4|q|CNTT|alo
-4|q|CNTT|?
-4|q|CNTT|[FILE] 1765379747_sniffers_report.docx
-4|q|CNTT|[FILE] 1765379800_MAX7219.PDF
-3|q|tuyen|[FILE] 1765380165_MAX7219.PDF
+4|tuyen|A|?
+4|q|A|lắm thế
+4|tuyen|A|ừ
+4|tuyen|A|?
+4|q|A|vcl
+4|tuyen|A|sao
+4|q|A|?
+4|q|A|gì
+4|tuyen|A|không
+4|tuyen|A|alo
+4|q|A|gì
 3|q|tuyen|alo
 3|tuyen|q|alo
-3|tuyen|q|alo
 3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|q|tuyen|lo cái c
-4|tuyen|AI|alo
-3|tuyen|q|alo
-3|admin|tuyen|xin thầydổi chủ đề chưa
-3|tuyen|admin|.
-3|tuyen|admin|.
-3|tuyen|admin|.
-3|tuyen|admin|.
-3|tuyen|admin|.
-3|tuyen|admin|.
-3|tuyen|admin|.
-3|tuyen|admin|[FILE] 1766116127_Y2526_S1_Final_Project.doc
-3|admin|tuyen|[FILE] 1766116144_pngegg.png
-3|tuyen|q|alo
-3|tuyen|q|alo
-3|tuyen|admin|alo
-3|tuyen|q|alo
-3|tuyen|q|?
-3|q|tuyen|gif
-3|q|tuyen|m
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|.
-3|q|tuyen|..
-3|q|tuyen|..
-3|q|tuyen|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|tuyen|q|.
-3|q|tuyen|.
-3|tuyen|admin|?
-4|q|AI|?
-4|q|AI|?
-4|q|AI|?
-3|tuyen|q|a
-3|q|tuyen|gì
-3|q|tuyen|?
-3|q|tuyen|/
-3|q|tuyen|?
-3|q|tuyen|[FILE] 1767517767_DeThiSo1_K56MTT.pdf
-3|q|tuyen|?
-3|q|qq|gì
-3|q|tuyen|.
-3|qq|q|alo
-3|tuyen|q|alo
-4|tuyen|CNTT|.
-3|q|qq|.
-3|qq|tuyen|.
-3|tuyen|q|thôi
-4|q|AI|alo
-4|q|AI|mai
-3|q|qq|ừ
-4|q|AI|d
-3|q|qq|f
-3|qq|q|alo
-4|q|AI|.
-3|qq|q|alo
-3|q|tuyen|alo
-3|qq|q|a
-4|qq|CNTT|.
-4|qq|CNTT|.
-4|qq|CNTT|.
-4|qq|CNTT|.
-4|tuyen|CNTT|.
-3|q|tuyen|i
-4|qq|CNTT|alo
-4|qq|CNTT|alo
-4|qq|CNTT|.
-4|qq|CNTT|.
-4|qq|CNTT|.
-4|qq|CNTT|.
-4|qq|CNTT|alo
-3|q|tuyen|alo
-3|q|tuyen|.
+3|q|tuyen|ok
+3|q2|q2|alo
+3|q2|q2|?
+3|q2|q|alo
+3|q2|q|alo
+3|q2|q|alo
+3|q2|q|alo
+3|q1|q|alo
+3|q1|q|[FILE] 1767707881_DeThiSo1_K58MTT.pdf
+3|q1|q|gì
+3|q1|q|?
+3|q1|q|vcl
+3|q|q1|>?
+3|q1|q|hay
+3|q|q1|ok
+3|a|b|alo
+3|b|a|?
+4|a|AI|?
+4|b|AI|ô
+3|a|b|?
+3|a|b|[FILE] 1767731044_DeThiSo1_K58MTT.pdf
+4|b|AI|alo
+4|b|AI|[FILE] 1767731068_DeThiSo1_K58MTT.pdf
+4|a|AI|giỏi
+3|a|b|[FILE] 1767731572_DeThiSo1_K58MTT.pdf

@@ -1,3 +1,2 @@
-CNTT|qq
-CNTT|tuyen
-AI|q
+A|q
+A|tuyen

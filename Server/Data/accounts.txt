@@ -1,5 +1,6 @@
+tuyen|1
 q|1
-tuyen|123
+q2|1
 qq|1
-admin|admin
-t|1
+q1|1
+b|1

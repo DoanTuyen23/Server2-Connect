@@ -12,7 +12,7 @@ import sys
 
 # --- CẤU HÌNH ---
 SERVER_IP = '127.0.0.1'
-SERVER_PORT = 8888
+SERVER_PORT = 8889
 PACK_FORMAT = f'i 32s 32s 32s 32s 1024s'
 PACK_SIZE = 1156
 
